@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+@import '../node_modules/flowbite/src/themes/default.css';
+@plugin "../node_modules/flowbite/plugin";
+@source "../node_modules/flowbite";
+@source "../src/**/*.{html,ts}";
+@theme {
+  --color-maincolor: #f74e00;
+  --color-seccolor: #0a0a0a;
+  --color-nav: #161616;
+}
+.active-link {
+  background-color: var(--color-maincolor);
+  color: white;
+}
+body {
+  background-color: var(--color-seccolor);
+}

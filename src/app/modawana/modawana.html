@@ -1,0 +1,216 @@
+<div
+  class="relative overflow-hidden pt-32 pb-16 bg-[#0a0a0a] min-h-[50vh] flex items-center justify-center"
+>
+  <!-- 1. خلفية الشبكة (Grid Layout) المربعات البيضاء -->
+  <div
+    class="absolute inset-0 z-0 opacity-[0.05]"
+    style="
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+      background-size: 30px 30px;
+    "
+  ></div>
+
+  <!-- 2. الإضاءة المركزية الكبيرة (Main Color Glow) - صغرت القطر شوية -->
+  <div
+    class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-maincolor/20 rounded-full blur-[100px] pointer-events-none z-0"
+  ></div>
+
+  <!-- 3. المحتوى (Content) -->
+  <div class="container mx-auto text-center relative z-10 px-4" dir="rtl">
+    <!-- الشارة (Badge) صغرت المارجن -->
+    <div class="flex justify-center mb-4">
+      <span
+        class="py-1 px-3 bg-maincolor/10 rounded-full border border-maincolor/20 text-white/60 text-[10px] font-medium tracking-wide backdrop-blur-sm"
+      >
+        مرحباً بك في مدونتنا
+      </span>
+    </div>
+
+    <!-- العنوان الرئيسي (تم تصغير الخط من 7xl لـ 5xl ومن 5xl لـ 4xl) -->
+    <h1 class="text-4xl md:text-5xl font-black text-white leading-tight">
+      استكشف <span class="text-maincolor italic">مقالاتنا</span>
+      <span class="block md:inline-block md:mr-2">وفنون التصوير</span>
+    </h1>
+
+    <!-- الوصف (تم تصغير الخط والمسافة العليا) -->
+    <p class="text-white/50 text-base md:text-lg mt-5 max-w-xl mx-auto leading-relaxed font-light">
+      اكتشف الدروس والرؤى وأفضل الممارسات لتطوير مهاراتك في التصوير الفوتوغرافي الحديث.
+    </p>
+
+    <!-- سهم صغير للأسفل (تم تصغير المسافة) -->
+    <div class="mt-8 animate-bounce">
+      <i class="fa-solid fa-chevron-down text-white/10 text-lg"></i>
+    </div>
+  </div>
+</div>
+
+<section class="bg-[#0a0a0a] pt-32 pb-10">
+  <div class="container mx-auto px-4 max-w-6xl">
+    <!-- التبويبات (Tabs) -->
+    <div class="flex flex-wrap justify-end gap-3 mb-12" dir="rtl">
+      <button
+        class="px-5 py-2 rounded-lg bg-maincolor text-white text-sm font-medium transition-all"
+      >
+        جميع المقالات
+      </button>
+      <button
+        class="px-5 py-2 rounded-lg bg-white/5 text-white/60 text-sm font-medium hover:text-maincolor hover:bg-white/10 transition-all focus:bg-maincolor focus:text-white"
+      >
+        إضاءة
+      </button>
+      <button
+        class="px-5 py-2 rounded-lg bg-white/5 text-white/60 text-sm font-medium hover:text-maincolor hover:bg-white/10 transition-all focus:bg-maincolor focus:text-white"
+      >
+        بورتريه
+      </button>
+      <button
+        class="px-5 py-2 rounded-lg bg-white/5 text-white/60 text-sm font-medium hover:text-maincolor hover:bg-white/10 transition-all focus:bg-maincolor focus:text-white"
+      >
+        مناظر طبيعية
+      </button>
+      <button
+        class="px-5 py-2 rounded-lg bg-white/5 text-white/60 text-sm font-medium hover:text-maincolor hover:bg-white/10 transition-all focus:bg-maincolor focus:text-white"
+      >
+        تقنيات
+      </button>
+      <button
+        class="px-5 py-2 rounded-lg bg-white/5 text-white/60 text-sm font-medium hover:text-maincolor hover:bg-white/10 transition-all focus:bg-maincolor focus:text-white"
+      >
+        معدات
+      </button>
+    </div>
+
+    <!-- شبكة المقالات (3 كروت في الصف) -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" dir="rtl">
+      <!-- الكارت الأول (كرره 3 مرات أو أكثر) -->
+      <div
+        class="group cursor-pointer flex flex-col h-full bg-white/[0.02] rounded-2xl overflow-hidden border border-white/5 hover:border-white/10 transition-all"
+      >
+        <!-- الصورة -->
+        <div class="relative overflow-hidden aspect-video">
+          <img
+            src="photo/1.jpg"
+            alt="Article"
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+          />
+        </div>
+
+        <!-- محتوى الكارت -->
+        <div class="p-5 flex-grow text-right">
+          <span class="text-white/40 text-xs mb-2 block">منذ 15 دقيقة • 5 دقائق قراءة</span>
+          <h3
+            class="text-white/90 text-xl font-bold mb-3 group-hover:text-maincolor transition-colors leading-snug"
+          >
+            أسرار الإضاءة الدرامية في تصوير الأشخاص
+          </h3>
+          <p class="text-white/50 text-sm line-clamp-2 leading-relaxed">
+            تعرف على كيفية توزيع الضوء والظل لخلق صور بورتريه احترافية تحاكي لقطات الأفلام العالمية.
+          </p>
+
+          <!-- الخط الصغير -->
+          <div class="w-1/2 h-[1px] bg-white/10 my-5"></div>
+
+          <!-- الجزء السفلي (الكاتب والسهم) -->
+          <div class="flex items-center justify-between mt-auto">
+            <div class="flex items-center gap-3">
+              <img
+                src="photo/1.jpg"
+                alt="Author"
+                class="w-8 h-8 rounded-full border border-white/20"
+              />
+              <span class="text-white/70 text-xs font-semibold">أحمد علي</span>
+            </div>
+            <!-- السهم البرتقالي داخل دائرة -->
+            <div
+              class="w-8 h-8 rounded-full border border-maincolor/30 flex items-center justify-center group-hover:bg-maincolor transition-all"
+            >
+              <i class="fa-solid fa-arrow-left text-maincolor group-hover:text-white text-xs"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- مثال كارت ثاني -->
+      <div
+        class="group cursor-pointer flex flex-col h-full bg-white/[0.02] rounded-2xl overflow-hidden border border-white/5 hover:border-white/10 transition-all"
+      >
+        <div class="relative overflow-hidden aspect-video">
+          <img
+            src="photo/2.jpg"
+            alt="Article"
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+          />
+        </div>
+        <div class="p-5 flex-grow text-right">
+          <span class="text-white/40 text-xs mb-2 block">منذ ساعتين • 8 دقائق قراءة</span>
+          <h3
+            class="text-white/90 text-xl font-bold mb-3 group-hover:text-maincolor transition-colors leading-snug"
+          >
+            أفضل 5 كاميرات للمبتدئين في 2024
+          </h3>
+          <p class="text-white/50 text-sm line-clamp-2 leading-relaxed">
+            إذا كنت تبحث عن أول كاميرا احترافية لك، إليك هذه القائمة الشاملة لأفضل الخيارات المتاحة.
+          </p>
+          <div class="w-1/2 h-[1px] bg-white/10 my-5"></div>
+          <div class="flex items-center justify-between mt-auto">
+            <div class="flex items-center gap-3">
+              <img
+                src="photo/2.jpg"
+                alt="Author"
+                class="w-8 h-8 rounded-full border border-white/20"
+              />
+              <span class="text-white/70 text-xs font-semibold">سارة حسن</span>
+            </div>
+            <div
+              class="w-8 h-8 rounded-full border border-maincolor/30 flex items-center justify-center group-hover:bg-maincolor transition-all"
+            >
+              <i class="fa-solid fa-arrow-left text-maincolor group-hover:text-white text-xs"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- مثال كارت ثالث -->
+      <div
+        class="group cursor-pointer flex flex-col h-full bg-white/[0.02] rounded-2xl overflow-hidden border border-white/5 hover:border-white/10 transition-all"
+      >
+        <div class="relative overflow-hidden aspect-video">
+          <img
+            src="photo/3.jfif"
+            alt="Article"
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+          />
+        </div>
+        <div class="p-5 flex-grow text-right">
+          <span class="text-white/40 text-xs mb-2 block">منذ يوم • 12 دقيقة قراءة</span>
+          <h3
+            class="text-white/90 text-xl font-bold mb-3 group-hover:text-maincolor transition-colors leading-snug"
+          >
+            دليل تصوير النجوم والمجرة بالهاتف
+          </h3>
+          <p class="text-white/50 text-sm line-clamp-2 leading-relaxed">
+            لا تحتاج لكاميرا غالية لتصوير السماء، هاتفك يمكنه فعل المستحيل بهذه الإعدادات.
+          </p>
+          <div class="w-1/2 h-[1px] bg-white/10 my-5"></div>
+          <div class="flex items-center justify-between mt-auto">
+            <div class="flex items-center gap-3">
+              <img
+                src="photo/3.jfif"
+                alt="Author"
+                class="w-8 h-8 rounded-full border border-white/20"
+              />
+              <span class="text-white/70 text-xs font-semibold">محمود خالد</span>
+            </div>
+            <div
+              class="w-8 h-8 rounded-full border border-maincolor/30 flex items-center justify-center group-hover:bg-maincolor transition-all"
+            >
+              <i class="fa-solid fa-arrow-left text-maincolor group-hover:text-white text-xs"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

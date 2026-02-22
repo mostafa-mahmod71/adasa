@@ -1,0 +1,142 @@
+<footer class="bg-[#0a0a0a] text-white pt-16 pb-8 border-t border-white/5" dir="rtl">
+  <div class="container mx-auto px-4 max-w-6xl">
+    <!-- الشبكة الرئيسية: 4 أعمدة مرتبة من اليمين للشمال -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12 text-right">
+      <!-- الصف الأول (أقصى اليمين): اللوجو والوصف -->
+      <div class="flex flex-col gap-6">
+        <div class="flex items-center gap-3">
+          <!-- المربع الملون باللون الرئيسي وحرف ع -->
+          <div
+            class="w-12 h-12 bg-maincolor rounded-xl flex items-center justify-center shadow-lg shadow-maincolor/20"
+          >
+            <span class="text-white text-2xl font-black">ع</span>
+          </div>
+          <span class="text-2xl font-bold tracking-wide text-white">عدسة</span>
+        </div>
+        <p class="text-white/50 text-sm leading-relaxed">
+          مدونة متخصصة في فن التصوير الفوتوغرافي، نشارك معكم أسرار المحترفين ونصائح عملية لتطوير
+          مهاراتكم.
+        </p>
+        <!-- الأيقونات في مربعات شبه شفافة -->
+        <div class="flex gap-3">
+          <div
+            class="w-10 h-10 bg-white/10 flex items-center justify-center rounded-lg cursor-pointer hover:bg-white/20 transition-colors"
+          >
+            <i class="fa-brands fa-facebook-f text-white/50"></i>
+          </div>
+          <div
+            class="w-10 h-10 bg-white/10 flex items-center justify-center rounded-lg cursor-pointer hover:bg-white/20 transition-colors"
+          >
+            <i class="fa-brands fa-twitter text-white/50"></i>
+          </div>
+          <div
+            class="w-10 h-10 bg-white/10 flex items-center justify-center rounded-lg cursor-pointer hover:bg-white/20 transition-colors"
+          >
+            <i class="fa-brands fa-instagram text-white/50"></i>
+          </div>
+          <div
+            class="w-10 h-10 bg-white/10 flex items-center justify-center rounded-lg cursor-pointer hover:bg-white/20 transition-colors"
+          >
+            <i class="fa-brands fa-youtube text-white/50"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- الصف الثاني: استكشف -->
+      <div>
+        <h4 class="text-lg font-bold mb-6 text-white">استكشف</h4>
+        <ul class="space-y-4">
+          <li>
+            <a
+              routerLink="/home"
+              class="text-white/50 hover:text-white transition-colors text-sm cursor-pointer block"
+              >الرئيسية</a
+            >
+          </li>
+          <li>
+            <a
+              routerLink="/modawana"
+              class="text-white/50 hover:text-white transition-colors text-sm cursor-pointer block"
+              >المدونة</a
+            >
+          </li>
+          <li>
+            <a
+              routerLink="/about"
+              class="text-white/50 hover:text-white transition-colors text-sm cursor-pointer block"
+              >من نحن</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <!-- الصف الثالث: التصنيفات -->
+      <div>
+        <h4 class="text-lg font-bold mb-6 text-white">التصنيفات</h4>
+        <ul class="space-y-4">
+          <li>
+            <a
+              routerLink=""
+              class="text-white/50 hover:text-white transition-colors text-sm cursor-pointer block"
+              >تصوير الطبيعة</a
+            >
+          </li>
+          <li>
+            <a
+              routerLink=""
+              class="text-white/50 hover:text-white transition-colors text-sm cursor-pointer block"
+              >دروس المونتاج</a
+            >
+          </li>
+          <li>
+            <a
+              routerLink=""
+              class="text-white/50 hover:text-white transition-colors text-sm cursor-pointer block"
+              >مراجعات الكاميرات</a
+            >
+          </li>
+          <li>
+            <a
+              routerLink=""
+              class="text-white/50 hover:text-white transition-colors text-sm cursor-pointer block"
+              >إضاءة البورتريه</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <!-- الصف الرابع (أقصى الشمال): ابقى على اطلاع -->
+      <div class="flex flex-col gap-4">
+        <h4 class="text-lg font-bold text-white">ابقى على اطلاع</h4>
+        <p class="text-white/50 text-sm">اشترك للحصول على أحدث المقالات والتحديثات.</p>
+        <div class="flex flex-col gap-3 mt-2">
+          <input
+            type="email"
+            placeholder="ادخل بريدك الالكتروني"
+            class="bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-maincolor/50 transition-all placeholder:text-white/30 text-right"
+          />
+          <button
+            class="bg-maincolor hover:opacity-90 text-white font-bold py-3 rounded-lg transition-all active:scale-95 shadow-lg shadow-maincolor/20"
+          >
+            اشترك
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- الخط السفلي الأخير -->
+    <div
+      class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4"
+    >
+      <div class="text-white/40 text-xs order-2 md:order-1">صنع بكل الحب ❤️ بواسطة فريق عدسة</div>
+      <div class="flex gap-6 text-white/40 text-xs order-1 md:order-2">
+        <span routerLink="" class="hover:text-white transition-colors cursor-pointer"
+          >سياسة الخصوصية</span
+        >
+        <span routerLink="" class="hover:text-white transition-colors cursor-pointer"
+          >شروط الخدمة</span
+        >
+      </div>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,342 @@
+<!-- 1. الهيدر (نسخة أقصر وأكثر تركيزاً لصفحة من نحن) -->
+<section class="relative pt-32 pb-16 flex items-center justify-center min-h-[50vh] bg-[#0a0a0a]">
+  <!-- خلفية الشبكة (Mesa Grid) بمربعات أصغر 30px -->
+  <div
+    class="absolute inset-0 z-0 opacity-[0.05]"
+    style="
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+      background-size: 30px 30px;
+    "
+  ></div>
+
+  <!-- الإضاءة المركزية بحجم ملموم (400px) -->
+  <div
+    class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-maincolor/15 rounded-full blur-[100px] pointer-events-none z-0"
+  ></div>
+
+  <div class="container mx-auto text-center relative z-10 px-4" dir="rtl">
+    <!-- الشارة (Badge) أصغر قليلاً -->
+    <div class="mb-4">
+      <span
+        class="py-1 px-3 bg-maincolor/10 rounded-full border border-maincolor/20 text-maincolor text-[10px] font-bold tracking-widest uppercase"
+      >
+        من نحن
+      </span>
+    </div>
+
+    <!-- العنوان الرئيسي (تم تصغيره من 8xl ليكون 5xl) -->
+    <h1 class="text-4xl md:text-6xl font-black mb-6 leading-tight tracking-tighter text-white">
+      مهمتنا هي
+      <span class="text-maincolor italic">الإعلام</span>
+      <span class="md:inline-block md:mr-2">والإلهام</span>
+    </h1>
+
+    <!-- الوصف (تم تقليل العرض الأقصى وحجم الخط) -->
+    <p class="text-white/50 text-base md:text-lg max-w-2xl mx-auto leading-relaxed font-light">
+      مدونة متخصصة في فن التصوير الفوتوغرافي، نشارك معكم أسرار المحترفين ونصائح عملية لتطوير
+      مهاراتكم. نحن شغوفون بمساعدة المصورين على التميز.
+    </p>
+
+    <!-- سهم صغير للأسفل لربط السكشن باللي تحته -->
+    <div class="mt-8 animate-bounce">
+      <i class="fa-solid fa-chevron-down text-white/10 text-lg"></i>
+    </div>
+  </div>
+</section>
+
+<!-- 2. الإحصائيات (Stats) -->
+<section class="py-12 border-y border-white/5 bg-white/[0.01]">
+  <div class="container mx-auto px-4 max-w-6xl">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div>
+        <h3 class="text-4xl font-black text-maincolor">+2 مليون</h3>
+        <p class="text-white/40 text-sm mt-2">قارئ شهرياً</p>
+      </div>
+      <div>
+        <h3 class="text-4xl font-black text-maincolor">+500</h3>
+        <p class="text-white/40 text-sm mt-2">مقالة منشورة</p>
+      </div>
+      <div>
+        <h3 class="text-4xl font-black text-maincolor">+50</h3>
+        <p class="text-white/40 text-sm mt-2">كاتب خبير</p>
+      </div>
+      <div>
+        <h3 class="text-4xl font-black text-maincolor">+15</h3>
+        <p class="text-white/40 text-sm mt-2">تصنيف فني</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. قيمنا (Our Values) -->
+<section class="py-24">
+  <div class="container mx-auto px-4 max-w-6xl text-center">
+    <h2 class="text-4xl font-bold mb-4">قيمنا</h2>
+    <p class="text-white/50 mb-16">المبادئ التي توجه كل ما نقوم بإنشائه</p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div
+        class="p-8 bg-white/5 border border-white/10 rounded-2xl hover:border-maincolor/50 transition-all group"
+      >
+        <div
+          class="w-12 h-12 bg-maincolor/20 rounded-xl flex items-center justify-center mb-6 mx-auto group-hover:scale-110 transition-transform"
+        >
+          <i class="fa-solid fa-gem text-maincolor text-xl"></i>
+        </div>
+        <h4 class="text-white font-bold mb-3 text-lg">الجودة أولاً</h4>
+        <p class="text-white/40 text-sm">محتوى مدروس ومكتوب بخبرة عالية</p>
+      </div>
+
+      <div
+        class="p-8 bg-white/5 border border-white/10 rounded-2xl hover:border-maincolor/50 transition-all group"
+      >
+        <div
+          class="w-12 h-12 bg-maincolor/20 rounded-xl flex items-center justify-center mb-6 mx-auto group-hover:scale-110 transition-transform"
+        >
+          <i class="fa-solid fa-bolt text-maincolor text-xl"></i>
+        </div>
+        <h4 class="text-white font-bold mb-3 text-lg">تركيز عملي</h4>
+        <p class="text-white/40 text-sm">أمثلة واقعية يمكنك تطبيقها فوراً</p>
+      </div>
+
+      <div
+        class="p-8 bg-white/5 border border-white/10 rounded-2xl hover:border-maincolor/50 transition-all group"
+      >
+        <div
+          class="w-12 h-12 bg-maincolor/20 rounded-xl flex items-center justify-center mb-6 mx-auto group-hover:scale-110 transition-transform"
+        >
+          <i class="fa-solid fa-heart text-maincolor text-xl"></i>
+        </div>
+        <h4 class="text-white font-bold mb-3 text-lg">المجتمع</h4>
+        <p class="text-white/40 text-sm">بيئة تعليمية تجمع آلاف المبدعين</p>
+      </div>
+
+      <div
+        class="p-8 bg-white/5 border border-white/10 rounded-2xl hover:border-maincolor/50 transition-all group"
+      >
+        <div
+          class="w-12 h-12 bg-maincolor/20 rounded-xl flex items-center justify-center mb-6 mx-auto group-hover:scale-110 transition-transform"
+        >
+          <i class="fa-solid fa-rotate text-maincolor text-xl"></i>
+        </div>
+        <h4 class="text-white font-bold mb-3 text-lg">دائماً محدث</h4>
+        <p class="text-white/40 text-sm">نواكب أحدث اتجاهات التصوير عالمياً</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. فريقنا (12 عضو - 4 صفوف) -->
+<section class="py-24 bg-white/[0.02]">
+  <div class="container mx-auto px-4 max-w-6xl text-center">
+    <h2 class="text-4xl font-bold mb-4">فريقنا</h2>
+    <p class="text-white/50 mb-4">تعرف على خبرائنا وكتابنا</p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-16 gap-x-10 mt-16">
+      <!-- سيتم تكرار هذا الكارت 12 مرة بالصور -->
+      <!-- صف 1 -->
+      <div
+        class="bg-white/5 p-8 rounded-3xl border border-white/10 hover:-translate-y-2 transition-all duration-300 group"
+      >
+        <img
+          src="https://i.pravatar.cc"
+          class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-maincolor/20 group-hover:border-maincolor transition-colors"
+          alt="سالم أحمد"
+        />
+        <h4 class="text-xl font-bold mb-1">سالم أحمد</h4>
+        <p class="text-maincolor/80 text-sm mb-6">مؤسس ومصور محترف</p>
+        <div class="flex justify-center gap-3">
+          <div
+            class="w-9 h-9 bg-white/5 rounded-lg flex items-center justify-center text-white/40 hover:text-maincolor hover:bg-white/10 cursor-pointer transition-all"
+          >
+            <i class="fa-brands fa-facebook-f"></i>
+          </div>
+          <div
+            class="w-9 h-9 bg-white/5 rounded-lg flex items-center justify-center text-white/40 hover:text-maincolor hover:bg-white/10 cursor-pointer transition-all"
+          >
+            <i class="fa-brands fa-instagram"></i>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="bg-white/5 p-8 rounded-3xl border border-white/10 hover:-translate-y-2 transition-all duration-300 group"
+      >
+        <img
+          src="https://i.pravatar.cc"
+          class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-maincolor/20 group-hover:border-maincolor transition-colors"
+          alt="أحمد علي"
+        />
+        <h4 class="text-xl font-bold mb-1">أحمد علي</h4>
+        <p class="text-maincolor/80 text-sm mb-6">مصور حياة برية</p>
+        <div class="flex justify-center gap-3">...</div>
+      </div>
+
+      <div
+        class="bg-white/5 p-8 rounded-3xl border border-white/10 hover:-translate-y-2 transition-all duration-300 group"
+      >
+        <img
+          src="https://i.pravatar.cc"
+          class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-maincolor/20 group-hover:border-maincolor transition-colors"
+          alt="سارة حسن"
+        />
+        <h4 class="text-xl font-bold mb-1">سارة حسن</h4>
+        <p class="text-maincolor/80 text-sm mb-6">خبيرة إضاءة بورتريه</p>
+        <div class="flex justify-center gap-3">...</div>
+      </div>
+
+      <!-- صف 2 -->
+      <div
+        class="bg-white/5 p-8 rounded-3xl border border-white/10 hover:-translate-y-2 transition-all duration-300 group"
+      >
+        <img
+          src="https://i.pravatar.cc"
+          class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-maincolor/20"
+          alt="ياسين محمد"
+        />
+        <h4 class="text-xl font-bold mb-1">ياسين محمد</h4>
+        <p class="text-maincolor/80 text-sm mb-6">محرر تقني</p>
+        <div class="flex justify-center gap-3">...</div>
+      </div>
+      <div
+        class="bg-white/5 p-8 rounded-3xl border border-white/10 hover:-translate-y-2 transition-all duration-300 group"
+      >
+        <img
+          src="https://i.pravatar.cc"
+          class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-maincolor/20"
+          alt="هنا خالد"
+        />
+        <h4 class="text-xl font-bold mb-1">هنا خالد</h4>
+        <p class="text-maincolor/80 text-sm mb-6">مصورة معمارية</p>
+        <div class="flex justify-center gap-3">...</div>
+      </div>
+      <div
+        class="bg-white/5 p-8 rounded-3xl border border-white/10 hover:-translate-y-2 transition-all duration-300 group"
+      >
+        <img
+          src="https://i.pravatar.cc"
+          class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-maincolor/20"
+          alt="كريم محمود"
+        />
+        <h4 class="text-xl font-bold mb-1">كريم محمود</h4>
+        <p class="text-maincolor/80 text-sm mb-6">متخصص مونتاج فيديو</p>
+        <div class="flex justify-center gap-3">...</div>
+      </div>
+
+      <!-- صف 3 -->
+      <div
+        class="bg-white/5 p-8 rounded-3xl border border-white/10 hover:-translate-y-2 transition-all duration-300 group"
+      >
+        <img
+          src="https://i.pravatar.cc1"
+          class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-maincolor/20"
+          alt="خالد عيسى"
+        />
+        <h4 class="text-xl font-bold mb-1">خالد عيسى</h4>
+        <p class="text-maincolor/80 text-sm mb-6">مقيّم معدات</p>
+        <div class="flex justify-center gap-3">...</div>
+      </div>
+      <div
+        class="bg-white/5 p-8 rounded-3xl border border-white/10 hover:-translate-y-2 transition-all duration-300 group"
+      >
+        <img
+          src="https://i.pravatar.cc2"
+          class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-maincolor/20"
+          alt="ليلى مراد"
+        />
+        <h4 class="text-xl font-bold mb-1">ليلى مراد</h4>
+        <p class="text-maincolor/80 text-sm mb-6">مصورة سفر</p>
+        <div class="flex justify-center gap-3">...</div>
+      </div>
+      <div
+        class="bg-white/5 p-8 rounded-3xl border border-white/10 hover:-translate-y-2 transition-all duration-300 group"
+      >
+        <img
+          src="https://i.pravatar.cc3"
+          class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-maincolor/20"
+          alt="عمر حسن"
+        />
+        <h4 class="text-xl font-bold mb-1">عمر حسن</h4>
+        <p class="text-maincolor/80 text-sm mb-6">مدرس فوتوشوب</p>
+        <div class="flex justify-center gap-3">...</div>
+      </div>
+
+      <!-- صف 4 -->
+      <div
+        class="bg-white/5 p-8 rounded-3xl border border-white/10 hover:-translate-y-2 transition-all duration-300 group"
+      >
+        <img
+          src="https://i.pravatar.cc1"
+          class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-maincolor/20"
+          alt="زياد طارق"
+        />
+        <h4 class="text-xl font-bold mb-1">زياد طارق</h4>
+        <p class="text-maincolor/80 text-sm mb-6">مصور رياضي</p>
+        <div class="flex justify-center gap-3">...</div>
+      </div>
+      <div
+        class="bg-white/5 p-8 rounded-3xl border border-white/10 hover:-translate-y-2 transition-all duration-300 group"
+      >
+        <img
+          src="https://i.pravatar.cc2"
+          class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-maincolor/20"
+          alt="نور عادل"
+        />
+        <h4 class="text-xl font-bold mb-1">نور عادل</h4>
+        <p class="text-maincolor/80 text-sm mb-6">محرر صحفي</p>
+        <div class="flex justify-center gap-3">...</div>
+      </div>
+      <div
+        class="bg-white/5 p-8 rounded-3xl border border-white/10 hover:-translate-y-2 transition-all duration-300 group"
+      >
+        <img
+          src="https://i.pravatar.cc3"
+          class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-maincolor/20"
+          alt="يوسف علي"
+        />
+        <h4 class="text-xl font-bold mb-1">يوسف علي</h4>
+        <p class="text-maincolor/80 text-sm mb-6">خبير تصوير جوي</p>
+        <div class="flex justify-center gap-3">...</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. الديف العريضة (Full Width CTA) -->
+<section class="w-full bg-[#0a0a0a] pt-12 pb-20">
+  <div class="w-full bg-maincolor relative overflow-hidden shadow-2xl">
+    <!-- طبقة إضاءة بيضاء خفيفة في الخلفية -->
+    <div class="absolute inset-0 bg-white/5 pointer-events-none"></div>
+
+    <div class="container mx-auto px-6 py-12 md:py-16 relative z-10">
+      <div
+        class="flex flex-col lg:flex-row items-center justify-between gap-10 text-center lg:text-right"
+      >
+        <div class="max-w-3xl">
+          <h2 class="text-white text-3xl md:text-5xl font-black mb-6 drop-shadow-sm">
+            لديك أسئلة؟ دعنا نتحدث!
+          </h2>
+          <p class="text-white/90 text-lg md:text-xl font-light leading-relaxed">
+            نحب أن نسمع منك. سواء كان لديك سؤال حول محتوانا، أو تريد المساهمة بشغفك، أو حتى إلقاء
+            التحية، فريقنا في انتظارك.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-4 min-w-[320px]">
+          <button
+            class="px-10 py-4 bg-[#0a0a0a] text-white font-bold rounded-full hover:scale-105 transition-all shadow-2xl active:scale-95"
+          >
+            تواصل معنا
+          </button>
+          <button
+            class="px-10 py-4 border-2 border-white text-white font-bold rounded-full hover:bg-white hover:text-maincolor transition-all hover:scale-105 active:scale-95"
+          >
+            تصفح المقالات
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
